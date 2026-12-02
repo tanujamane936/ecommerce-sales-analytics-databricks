@@ -84,7 +84,7 @@ Order status: Delivered 1,200, Shipped 277, Processing 178, Cancelled 176, Retur
 2. **Products**: top 10 and bottom 10 products, units sold by category, product ranking table.
 3. **Payments & Orders**: revenue and orders by payment mode, payment contribution %, average transaction value, order status distribution, delivery and cancellation rates.
 
-## Notes
+## Actionable Insights
 
 - Revenue and sales analysis uses **Delivered** orders only. The order lifecycle uses all valid statuses.
 - The source data has the status `Processing` (not `Pending`), so `Processing` is treated as a valid status.
